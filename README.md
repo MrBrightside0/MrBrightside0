@@ -50,7 +50,7 @@ the other. What's below is what I can point at.
 
 | Project | What it does | Link |
 |---|---|---|
-| **Marsception** | Finds places on Earth shaped like craters at the lunar south pole and Jezero, Mars, using open NASA and ESA data, then lets you test a rover there in a browser game. Explainable model trained on 4,288 lunar and 573 Martian craters; every site states where the analogy breaks. Team of six. | [marsception.us](https://marsception.us) · [repo](https://github.com/Niettzche/spaceapps-2026) |
+| **Marsception** | Finds places on Earth shaped like craters at the lunar south pole and Jezero, Mars, using open NASA and ESA data, then lets you test a rover there in a browser game. Explainable model trained on 4,288 lunar and 573 Martian craters; every site states where the analogy breaks. I led the team of six. | [marsception.us](https://marsception.us) · [repo](https://github.com/Niettzche/spaceapps-2026) |
 
 Full write-ups, screenshots and walkthroughs live at **[edmundo.dev](https://edmundo.dev)**.
 
