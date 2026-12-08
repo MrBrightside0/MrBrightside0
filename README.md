@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/MrBrightside0/MrBrightside0/blob/main/assets/banner_profile.gif" alt="Banner" width="100%"/>
+  <img src="assets/banner_profile.gif" alt="Banner" width="100%"/>
 </p>
 
 <h3 align="center">Edmundo Ramsés Moreno González</h3>
@@ -19,8 +19,8 @@ Fifth semester of AI Engineering at FIME, UANL. Since 2025 I've worked at the
 UANL University Hospital, where I lead **hu-ai-onco**, a mammography decision-support
 platform that runs on top of the hospital PACS.
 
-On the side I build for MasterCreators, run my own agency since high school, and
-founded **GEIIA**, my faculty's AI student group, now 350 members.
+On the side I build for MasterCreators and founded **GEIIA**, my faculty's AI
+student group, now 350 members.
 
 Most of what I work on is private. Client contracts on one side, hospital data on
 the other. What's below is what I can point at.
@@ -42,9 +42,15 @@ the other. What's below is what I can point at.
 | Project | What it does | Link |
 |---|---|---|
 | **Galea Asesorías** | Tutoring platform for medical students. AES-128 encrypted HLS video, key released only on a valid session, forensic watermarking. 70+ users. | [galeaaegis.com](https://galeaaegis.com) |
-| **Factura Sin Límites** | Sales agent that sells software and then opens the client's account by driving the browser itself. Ships with an anti-hallucination test suite. | [facturasinlimites.com](https://facturasinlimites.com) |
+| **Factura Sin Límites** | Sales agent that sells software and then opens the client's account by driving the browser itself. Ships with an anti-hallucination test suite. | [facturasinlimites.com.mx](https://facturasinlimites.com.mx) |
 | **Nutrición Colectiva** | Operations platform for a food business. 29 backend routers, two AI agents, WhatsApp and Messenger on Meta Cloud API, Stripe. | [nutricioncolectiva.mx](https://nutricioncolectiva.mx) |
 | **R3D Forge** | 3D printing shop with live quoting. Prices come from actually slicing the STL with headless OrcaSlicer, not from a formula. | [r3dforge.com.mx](https://r3dforge.com.mx) |
+
+### Open science · NASA Space Apps Challenge 2026
+
+| Project | What it does | Link |
+|---|---|---|
+| **Marsception** | Finds places on Earth shaped like craters at the lunar south pole and Jezero, Mars, using open NASA and ESA data, then lets you test a rover there in a browser game. Explainable model trained on 4,288 lunar and 573 Martian craters; every site states where the analogy breaks. Team of six. | [marsception.us](https://marsception.us) · [repo](https://github.com/Niettzche/spaceapps-2026) |
 
 Full write-ups, screenshots and walkthroughs live at **[edmundo.dev](https://edmundo.dev)**.
 
@@ -73,12 +79,14 @@ Full write-ups, screenshots and walkthroughs live at **[edmundo.dev](https://edm
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MrBrightside0&show_icons=true&theme=chartreuse-dark&hide_border=true&title_color=00ff66&icon_color=00ff66&text_color=ffffff&bg_color=0a0a0a" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=MrBrightside0&theme=dark&hide_border=true&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&background=0a0a0a" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=MrBrightside0&theme=dark&hide_border=true&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&background=0a0a0a" width="60%" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/MrBrightside0/MrBrightside0/blob/main/assets/github-contribution-grid-snake.svg" width="90%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg" />
+    <img src="assets/github-contribution-grid-snake.svg" alt="Contribution snake" width="90%" />
+  </picture>
 </p>
 
 <p align="center"><sub><i>Crafting clean code & chaotic ideas.</i></sub></p>
