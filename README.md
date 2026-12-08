@@ -58,7 +58,7 @@ I led the team of six. · [repo](https://github.com/Niettzche/spaceapps-2026)
 ---
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MrBrightside0&theme=dark&hide_border=true&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&background=0a0a0a" alt="Streak" width="60%"/>
+  <img src="assets/streak.svg" alt="Contributions and streak" width="60%"/>
 </p>
 
 <p align="center">
