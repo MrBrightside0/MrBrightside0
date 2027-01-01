@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="6,911 contributions in the last year, current streak 5 days, longest streak 44 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="6,911 contributions in the last year, current streak 0 days, longest streak 44 days">
   <style>
     .n { font: 700 28px 'Segoe UI', Ubuntu, sans-serif; fill: #ffffff; }
     .l { font: 400 14px 'Segoe UI', Ubuntu, sans-serif; fill: #ffffff; }
@@ -14,7 +14,7 @@
     <text x="82.5" y="140" class="s">Dec 28, 2025 – Present</text>
 
     <circle cx="247.5" cy="71" r="40" fill="none" stroke="#00ff66" stroke-width="5"/>
-    <text x="247.5" y="81" class="n">5</text>
+    <text x="247.5" y="81" class="n">0</text>
     <text x="247.5" y="140" class="v">Current Streak</text>
     <text x="247.5" y="162" class="s">days in a row</text>
 
